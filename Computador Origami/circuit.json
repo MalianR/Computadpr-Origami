@@ -1,0 +1,30 @@
+{
+    "inputs": [
+        "a",
+        "b"
+    ],
+    "pleats": [
+        {
+            "name": "XOR1",
+            "type": "XOR",
+            "inputs": [
+                "a",
+                "b"
+            ],
+            "output": "sum"
+        },
+        {
+            "name": "AND1",
+            "type": "AND",
+            "inputs": [
+                "a",
+                "b"
+            ],
+            "output": "carry"
+        }
+    ],
+    "outputs": [
+        "sum",
+        "carry"
+    ]
+}

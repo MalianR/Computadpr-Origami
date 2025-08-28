@@ -1,0 +1,89 @@
+{
+    "pleats": [
+        {
+            "name": "a",
+            "value": true
+        },
+        {
+            "name": "b",
+            "value": false
+        },
+        {
+            "name": "sum",
+            "value": null
+        },
+        {
+            "name": "carry",
+            "value": null
+        },
+        {
+            "name": "n1",
+            "value": null
+        },
+        {
+            "name": "n2",
+            "value": null
+        },
+        {
+            "name": "n3",
+            "value": null
+        }
+    ],
+    "gadgets": [
+        {
+            "id": "g1",
+            "type": "AND",
+            "inputs": [
+                "a",
+                "b"
+            ],
+            "outputs": [
+                "carry"
+            ]
+        },
+        {
+            "id": "g2",
+            "type": "NAND",
+            "inputs": [
+                "a",
+                "b"
+            ],
+            "outputs": [
+                "n1"
+            ]
+        },
+        {
+            "id": "g3",
+            "type": "AND",
+            "inputs": [
+                "a",
+                "n1"
+            ],
+            "outputs": [
+                "n2"
+            ]
+        },
+        {
+            "id": "g4",
+            "type": "AND",
+            "inputs": [
+                "b",
+                "n1"
+            ],
+            "outputs": [
+                "n3"
+            ]
+        },
+        {
+            "id": "g5",
+            "type": "OR",
+            "inputs": [
+                "n2",
+                "n3"
+            ],
+            "outputs": [
+                "sum"
+            ]
+        }
+    ]
+}
