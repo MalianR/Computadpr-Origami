@@ -37,8 +37,8 @@
 
 Clona este repositorio y asegúrate de tener Python 3.10+:
 ```bash
-git clone https://github.com/tuusuario/tu-repo.git
-cd tu-repo
+git clone https://github.com/Julian-Rincon/Computador-Origami.git
+cd Computador-Origami
 pip install -r requirements.txt
 ```
 Dependencias principales:
